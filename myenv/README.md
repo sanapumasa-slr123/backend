@@ -655,3 +655,6 @@ MIT License - feel free to use this project
 ## Support
 
 For issues or questions, please contact the development team.
+checking for api/v1
+example: http://127.0.0.1:8000/api/v1
+git c
